@@ -62,7 +62,7 @@ Each theme covers all 17 Windows cursor roles: Normal Select, Help, Working in B
 ### Run from source
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/cursorify.git
+git clone https://github.com/Muhtasim-Masum-Hasnayen/cursorify.git
 cd cursorify
 python -m venv .venv
 .venv\Scripts\activate.bat
